@@ -1,0 +1,78 @@
+{
+  "name": "song-splitter-frontend",
+  "version": "1.0.0",
+  "description": "Music source separation app - split songs into instruments",
+  "private": true,
+  "proxy": "http://localhost:5000",
+  "homepage": "/",
+
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.14.2",
+    "axios": "^1.5.0",
+    "dotenv": "^16.3.1",
+
+    "audio-related": "^0.0.1",
+    "react-waveform-progress": "^1.1.0",
+
+    "ui-libraries": "^0.0.1",
+    "react-icons": "^4.11.0",
+    "tailwindcss": "^3.3.3",
+    "classnames": "^2.3.2",
+
+    "state-management": "^0.0.1",
+    "zustand": "^4.4.0",
+
+    "utilities": "^0.0.1",
+    "lodash": "^4.17.21"
+  },
+
+  "devDependencies": {
+    "react-scripts": "5.0.1",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@types/node": "^20.5.0"
+  },
+
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "dev": "PORT=3000 react-scripts start"
+  },
+
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+
+  "keywords": [
+    "music",
+    "source-separation",
+    "audio",
+    "demucs",
+    "stems",
+    "instruments",
+    "musician",
+    "practice"
+  ],
+
+  "author": "Your Name",
+  "license": "MIT"
+}

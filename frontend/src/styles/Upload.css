@@ -1,0 +1,166 @@
+.upload-page {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.upload-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  max-width: 700px;
+}
+
+.upload-header {
+  text-align: center;
+  gap: 16px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.upload-header h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.upload-header p {
+  font-size: 18px;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.upload-box {
+  width: 100%;
+  border: 3px dashed white;
+  border-radius: 20px;
+  padding: 80px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-box:hover,
+.upload-box.active {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.02);
+}
+
+.upload-icon {
+  font-size: 64px;
+}
+
+.upload-text {
+  text-align: center;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.upload-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.upload-subtitle {
+  font-size: 16px;
+  opacity: 0.8;
+  margin: 0;
+}
+
+.file-formats {
+  gap: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.file-formats span {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.file-size {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+.browse-button {
+  background: white;
+  color: #667eea;
+  border: none;
+  padding: 16px 48px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.browse-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.error-message {
+  background: rgba(255, 59, 48, 0.9);
+  color: white;
+  padding: 16px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+}
+
+.upload-info {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+}
+
+.upload-info p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .upload-header h1 {
+    font-size: 36px;
+  }
+
+  .upload-box {
+    padding: 60px 20px;
+  }
+
+  .browse-button {
+    padding: 12px 32px;
+    font-size: 16px;
+  }
+}

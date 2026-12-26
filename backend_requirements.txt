@@ -1,0 +1,47 @@
+# Song Splitter - Backend Dependencies
+# Install with: pip install -r backend_requirements.txt
+
+# Web Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+python-dotenv==1.0.0
+
+# Audio Processing
+librosa==0.10.0
+soundfile==0.12.1
+numpy==1.24.3
+scipy==1.11.2
+
+# API & Requests
+requests==2.31.0
+aiohttp==3.8.5
+
+# Source Separation (Choose ONE below)
+
+# Option 1: Replicate API Integration
+replicate==0.14.0
+
+# Option 2: Local Demucs (Completely Free)
+# Uncomment this line if using Local Demucs instead of Replicate
+# demucs==4.0.0
+
+# Audio I/O
+pydub==0.25.1
+
+# Database (Optional - for storing user sessions)
+# SQLAlchemy==2.0.20
+# flask-sqlalchemy==3.0.5
+
+# Utilities
+python-multipart==0.0.6
+tqdm==4.65.0  # Progress bars
+pydantic==2.3.0  # Data validation
+
+# Development (Optional)
+# pytest==7.4.0
+# black==23.9.1  # Code formatter
+# flake8==6.0.0  # Linter
+
+# Production (Optional)
+# gunicorn==21.2.0  # Production server
+# gevent==23.9.1  # Async support
